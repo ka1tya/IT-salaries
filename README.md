@@ -1,6 +1,6 @@
 # IT Salaries UA
 
-Проєкт досліджує, від чого залежать зарплати в українському IT р ринку та як вони змінюються з часом. Основою є опитування DOU за останні півтора року.
+Проєкт досліджує, від чого залежать зарплати в українському IT та як вони змінюються з часом. Основою є опитування DOU за останні півтора року.
 
 ## Дані
 
@@ -29,17 +29,17 @@ Python (pandas, httpx, psycopg), PostgreSQL, Docker Compose. Для тестув
 
 Потрібен Docker. Запуск бази й завантаження даних:
 
-​`
+```
 docker compose up -d
 docker compose run --rm app
-​`
+```
 
 Перевірка якості даних і тести:
 
-​`
+```
 docker compose run --rm app python -m src.quality
 docker compose run --rm app pytest
-​`
+```
 
-База доступна через pgAdmin: <http://localhost:8082>
+База доступна через pgAdmin: <http://localhost:8082><br>
 Параметри підключення: host `db`, порт `5432`, база `IT-salaries`, логін і пароль `salaries`
